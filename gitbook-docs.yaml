@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=https://api.gitbook.com/gitbook-docs.yaml
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+version: 1
+site:
+  title: XOOPS WF-Downloads Tutorial
+  structure:
+    - type: space
+      key: space-wfdownloads-tutorial
+      title: XOOPS WF-Downloads Tutorial
+      path: wfdownloads-tutorial
+      default: true
+      content:
+        directory: ./
